@@ -221,7 +221,7 @@ Cloud 版本默认会在首次视频分析时下载 YOLO 权重，并初始化�
 
 ## License
 
-MIT License
+本仓库的原创代码采用 [Apache License 2.0](LICENSE)。第三方依赖与模型权重遵循各自的许可条款。
 
 ## Acknowledgements
 
